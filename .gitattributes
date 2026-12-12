@@ -1,0 +1,53 @@
+* text=auto
+
+# Unity YAML: merge as text, keep LF
+*.unity text eol=lf
+*.prefab text eol=lf
+*.asset text eol=lf
+*.meta text eol=lf
+*.mat text eol=lf
+*.anim text eol=lf
+*.controller text eol=lf
+*.cs text eol=lf diff=csharp
+
+# Images
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.psd binary
+*.psb binary
+*.tga binary
+*.tif binary
+*.tiff binary
+*.bmp binary
+*.exr binary
+*.hdr binary
+*.aseprite binary
+*.ase binary
+
+# Audio
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.aif binary
+*.aiff binary
+*.flac binary
+
+# Video
+*.mp4 binary
+*.mov binary
+*.webm binary
+
+# Fonts
+*.ttf binary
+*.otf binary
+
+# 3D / misc binaries
+*.fbx binary
+*.blend binary
+*.dll binary
+*.so binary
+*.bundle binary
+*.a binary
+*.zip binary
